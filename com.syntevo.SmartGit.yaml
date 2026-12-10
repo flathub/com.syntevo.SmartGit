@@ -37,8 +37,8 @@ modules:
         path: entrypoint.sh
       - type: file
         dest-filename: smartgit-linux.tar.gz
-        sha256: 42900f2a08b51d968a37c11b230761296e60b322d7a55267e2015c42682dd45a
-        url: https://download.smartgit.dev/smartgit/smartgit-26_2_029-linux-amd64.tar.gz
+        sha256: 3a70ac770692673ba3a104b3e7c1617ebc52379d0b9368924f8b3fde5d8eb526
+        url: https://download.smartgit.dev/smartgit/smartgit-26_2_030-linux-amd64.tar.gz
         x-checker-data:
           type: html
           url-template: https://download.smartgit.dev/smartgit/smartgit-${version}-linux-amd64.tar.gz
